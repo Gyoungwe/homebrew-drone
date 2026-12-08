@@ -6,6 +6,7 @@ Official Homebrew Cask tap for **[Drone](https://github.com/Gyoungwe/Drone)** â€
 
 ```bash
 brew tap Gyoungwe/drone
+brew trust Gyoungwe/drone
 brew install --cask --no-quarantine drone
 ```
 

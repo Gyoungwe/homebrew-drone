@@ -15,7 +15,7 @@ cask "drone" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Drone.app"
 
