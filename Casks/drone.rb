@@ -1,9 +1,9 @@
 cask "drone" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.39.3"
-  sha256 arm:   "38a1fe901f69c17d445fbdf6605a9984c14a31c64a22672cc66c25128d0f8a15",
-         intel: "70c9e505a9137839f0d7bba87be7e794df3d0bf28c65b1ec2cc71fcffe69fc4b"
+  version "0.39.4"
+  sha256 arm:   "12562ac07983975d9953e8feb68452b87d001a36e74b7aa10b78ab1808f3887f",
+         intel: "1782bae8d7e0dc889c482f26ce875ee49d5d3652f36d3d5d1e5050454df63189"
 
   url "https://github.com/Gyoungwe/Drone/releases/download/v#{version}/drone-mac-#{arch}.dmg"
   name "Drone"
