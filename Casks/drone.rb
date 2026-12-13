@@ -1,11 +1,8 @@
 cask "drone" do
-  arch arm: "arm64", intel: "x64"
+  version "0.40.0"
+  sha256 "9151da35e3f0ba93c7bc2c7871443f3c0054ac62c7a0805fd85af8e016ef93b0"
 
-  version "0.39.5"
-  sha256 arm:   "29de340df2165041b06d83c598c1c94f642e65e0b2f89fc41dc2651afb6f1881",
-         intel: "b3eef4cd45d609d7f410186fc1bcad35156d9cf16f66ff187d27a04e008447a5"
-
-  url "https://github.com/Gyoungwe/Drone/releases/download/v#{version}/drone-mac-#{arch}.dmg"
+  url "https://github.com/Gyoungwe/Drone/releases/download/v#{version}/drone-mac-arm64.dmg"
   name "Drone"
   desc "Local-first scientific research workbench built on the Pi coding agent"
   homepage "https://github.com/Gyoungwe/Drone"
@@ -16,6 +13,7 @@ cask "drone" do
   end
 
   depends_on macos: :ventura
+  depends_on arch: :arm64
 
   app "Drone.app"
 
