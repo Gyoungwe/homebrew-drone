@@ -1,6 +1,6 @@
 cask "drone" do
-  version "0.43.0"
-  sha256 "a58146cdf6e986239116e8ad0acd35f1eb5f387c4853074ac4e0fd681a3ca558"
+  version "0.45.0"
+  sha256 "7e8b09500597b1ffd8642a678cfd8f8da7f17923c50898c8b4d4a48f8c9aa52c"
 
   url "https://github.com/Gyoungwe/Drone/releases/download/v#{version}/drone-mac-arm64.dmg"
   name "Drone"
